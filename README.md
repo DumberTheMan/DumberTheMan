@@ -9,6 +9,7 @@
 * Machine Learning
 * Video Games
 * 3D Modelling
+* Physics
 
 ## What I work with
 * **Languages:** C (C99), Python 
